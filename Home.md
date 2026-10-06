@@ -10,6 +10,7 @@
 - [使用示例](使用示例)
 - [二次开发](二次开发)
 - [导入格式](导入格式)
+- [部署](https://github.com/JHPatchouli/clawbot-roleplay/blob/main/docs/部署.md)
 
 ## English
 
@@ -21,6 +22,7 @@ Character relationships continue across sessions: memory keeps experiences and a
 - [Examples](Examples)
 - [Development](Development)
 - [Import formats](Import-Formats)
+- [Deployment](https://github.com/JHPatchouli/clawbot-roleplay/blob/main/docs/Deployment.md)
 
 ## 功能状态
 

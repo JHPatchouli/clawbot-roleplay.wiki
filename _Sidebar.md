@@ -5,6 +5,7 @@
 - [使用示例](使用示例)
 - [二次开发](二次开发)
 - [导入格式](导入格式)
+- [部署](https://github.com/JHPatchouli/clawbot-roleplay/blob/main/docs/部署.md)
 
 ## English
 
@@ -13,3 +14,4 @@
 - [Examples](Examples)
 - [Import formats](Import-Formats)
 - [Development](Development)
+- [Deployment](https://github.com/JHPatchouli/clawbot-roleplay/blob/main/docs/Deployment.md)
