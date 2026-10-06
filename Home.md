@@ -1,6 +1,6 @@
 # ClawBot 角色扮演后端框架
 
-可扩展的 ClawBot 角色扮演后端，支持人设、长期记忆、工具调用、时间与天气感知，以及主动开口。
+基于 ClawBot 微信接口的可扩展角色扮演后端，支持人设、长期记忆、工具调用、时间与天气感知，以及主动开口。
 
 角色关系跨会话延续：记忆保留经历和约定，时间和天气进入每轮上下文，角色可以按现实时间主动开口。当前以文字为主；后续方向是语音输入到语音回复，以及图片、视频、语音和链接的同一轮交互。
 
@@ -13,7 +13,7 @@
 
 ## English
 
-An extensible roleplay backend for ClawBot, with personas, long-term memory, tools, time and weather perception, and proactive messages.
+An extensible roleplay backend for the ClawBot WeChat interface, with personas, long-term memory, tools, time and weather perception, and proactive messages.
 
 Character relationships continue across sessions: memory keeps experiences and agreements, time and weather enter each turn, and a character can speak first based on real-world time. The current interface is text-first. The direction is speech input followed by spoken replies, then images, video, audio, and links in the same turn.
 
