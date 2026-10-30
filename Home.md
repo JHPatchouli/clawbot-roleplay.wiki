@@ -11,6 +11,7 @@
 - [二次开发](二次开发)
 - [导入格式](导入格式)
 - [部署](https://github.com/JHPatchouli/clawbot-roleplay/blob/main/docs/部署.md)
+- [变更记录](https://github.com/JHPatchouli/clawbot-roleplay/blob/main/CHANGELOG.md)
 
 ## English
 
@@ -23,6 +24,7 @@ Character relationships continue across sessions: memory keeps experiences and a
 - [Development](Development)
 - [Import formats](Import-Formats)
 - [Deployment](https://github.com/JHPatchouli/clawbot-roleplay/blob/main/docs/Deployment.md)
+- [Changelog](https://github.com/JHPatchouli/clawbot-roleplay/blob/main/CHANGELOG.md)
 
 ## 功能状态
 

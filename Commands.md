@@ -22,6 +22,10 @@ There are three statuses:
 | `/usage` | Show token usage and cache hit rate |
 | `/pending` | Show messages waiting after a send failure; `/pending retry` sends them now |
 
+Failed text stays in the retry queue. After the head item fails more than 10 times, automatic replay pauses with exponential backoff for up to one hour; the content is not deleted. Use `/pending` to inspect it or `/pending retry` to try again immediately.
+
+Files and images use a separate outbox. Each new inbound message retries only the oldest item, and the same file is not queued twice. An item is removed after 6 hours or 3 consecutive failures.
+
 ## Stable: models
 
 | Command | Purpose |
@@ -33,6 +37,8 @@ There are three statuses:
 | `/model use <number-or-name>` | Switch model |
 | `/thinking` | Show the reasoning setting |
 | `/thinking budget <n>` | Set the reasoning budget |
+
+Reasoning is controlled only by request parameters, not prompt wording. The DeepSeek preset uses the Responses API: images are converted to its image input, JSON mode uses `text.format`, and Chat Completions-only fields are not mixed into the request. Nudges after an empty reply or the tool-call limit are appended as user messages, so a system message is not placed after the user message.
 | `/balance` | Query balance when the provider supports it |
 | `/embed` | Configure the embedding model |
 | `/max` | Show generation limits for replies, memory extraction, and summaries |
